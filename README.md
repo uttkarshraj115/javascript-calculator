@@ -42,6 +42,50 @@ calculator/
 ## 🔧 How to Use
 1. Clone this repository  
 
+git clone https://github.com/uttkarshraj115/javascript-calculator.git 
 ---
+
+2. Open `index.html` in any browser
+3. Start calculating! 🎉
+
+---
+
+## 📌 Future Improvements (Optional)
+- Add keyboard support
+- Add scientific calculator mode
+- Add dark & light theme toggle
+
+---
+
+## 🤝 Contributing
+Contributions are welcome!  
+To contribute:
+1. Fork the repo
+2. Create a new branch
+3. Commit changes
+4. Open a pull request
+
+---
+
+## 💡 Why This Project?
+This project helped me improve:
+- JavaScript logic building
+- DOM event handling
+- Responsive UI design
+
+---
+
+## 👤 Author
+**Uttkarsh Raj**  
+📩 Email: uttkarshraj115@gmail.com  
+🔗 https://www.linkedin.com/in/uttkarsh-raj-b205181b9/
+
+---
+
+### ⭐ Show Your Support
+If you like this project, don't forget to give the repository a **Star ⭐ on GitHub!**
+
+---
+
 
 
